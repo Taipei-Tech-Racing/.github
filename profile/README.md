@@ -3,11 +3,6 @@
 </p>
 
 <p align="center">
-  <b>按下開關，到車子衝出去，中間的每一步都是我們做的。</b><br>
-  電路、電池、控制，三組人，一台電動方程式賽車。
-</p>
-
-<p align="center">
   <img src="assets/crew.svg" width="804" alt="電路組、電池組、控制組">
 </p>
 
