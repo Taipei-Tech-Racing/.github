@@ -44,7 +44,7 @@
 
 <p align="center">
   <a href="https://youtu.be/vW0jrR5h2b8"><img src="assets/board_BMU.svg" width="400" alt="TTR9 BMU 電池管理：收齊每個模組的資料"></a>
-  <img src="assets/board_CMU.svg" width="400" alt="TTR9 CMU 電芯監測：量每一串電芯的電壓和溫度">
+  <a href="https://youtu.be/eMu6pcdP0L4"><img src="assets/board_CMU.svg" width="400" alt="TTR9 CMU 電芯監測：量每一串電芯的電壓和溫度"></a>
 </p>
 
 <p align="center">
