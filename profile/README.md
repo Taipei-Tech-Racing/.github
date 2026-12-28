@@ -52,7 +52,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/car_ttr8.svg" width="804" alt="TTR8，2024 到 2025，澳洲最佳車檢、台灣盃冠軍">
+  <a href="https://youtu.be/Cp3Vrffv4r0"><img src="assets/car_ttr8.svg" width="804" alt="TTR8，2024 到 2025，澳洲最佳車檢、台灣盃冠軍"></a>
 </p>
 
 <p align="center">
