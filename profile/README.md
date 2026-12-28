@@ -34,12 +34,12 @@
 </p>
 
 <p align="center">
-  <img src="assets/board_PCU.svg" width="804" alt="TTR8 PCU 高壓預充電控制板：讓高壓慢慢接上，確認沒問題才放行">
+  <a href="https://youtu.be/eZlbr5aMFZM"><img src="assets/board_PCU.svg" width="804" alt="TTR8 PCU 高壓預充電控制板：讓高壓慢慢接上，確認沒問題才放行"></a>
 </p>
 
 <p align="center">
-  <img src="assets/board_ECU.svg" width="400" alt="TTR8 ECU 整車控制：感測、儀表、紀錄都到這裡集合">
-  <img src="assets/board_SU.svg" width="400" alt="TTR8 SU 安全監控：煞車、絕緣、電流，不對就斷電">
+  <a href="https://youtu.be/2GLjZ8ZKLpY"><img src="assets/board_ECU.svg" width="400" alt="TTR8 ECU 整車控制：感測、儀表、紀錄都到這裡集合"></a>
+  <a href="https://youtu.be/Bm9weovCbWQ"><img src="assets/board_SU.svg" width="400" alt="TTR8 SU 安全監控：煞車、絕緣、電流，不對就斷電"></a>
 </p>
 
 <p align="center">
